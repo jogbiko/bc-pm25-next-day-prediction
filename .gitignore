@@ -221,3 +221,37 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Data (too large; Notebook 1 downloads it from the BC FTP site) ---
+raw/
+parquet/
+e3_local/
+*.csv.gz
+results/station_day.csv
+results/test_predictions.csv
+
+# --- Trained models (re-created by Notebook 3) ---
+models/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Spark ---
+spark-warehouse/
+metastore_db/
+derby.log
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Secrets (never commit) ---
+.env
+*.json.key
+credentials*.json
