@@ -33,8 +33,8 @@ notebooks/
   02_cleaning_and_features.ipynb            station pairing, cleaning, daily values, features + next-day label
   03_models_e1_e2.ipynb                     persistence, climatology, logistic regression, random forest; E1, E2
   04_e3_scaling.ipynb                       E3: Spark 1 core vs 2 cores vs pandas at 25/50/75/100% of data
-  05_demo_episode_replay.ipynb              demo: saved models replay a real 2023–2024 episode day by day
-  06_live_forecast.ipynb                    optional extension: forecast tomorrow from BC's live (unverified) feed
+  05_demo.ipynb              demo: saved models replay a real 2023–2024 episode day by day
+ 
 results/        CSV tables produced by the notebooks
 figures/        PNG charts produced by the notebooks
 data/           placeholders only — data are downloaded by Notebook 01 (see data/README.md)
@@ -54,7 +54,7 @@ requirements.txt
 | 03 | ~20 min | `e1_metrics_test.csv`, `e1_metrics_onset_days.csv`, `e2_*.csv`, `test_predictions.csv`, saved models |
 | 04 | ~90 min (resumable) | `e3_runs.csv`, `e3_scaling_summary.csv`, `e3_scaling.png` |
 | 05 | ~2 min | episode replay table, `demo_episode_replay.png` |
-| 06 *(optional)* | ~5 min | `live_forecast_<date>.csv` — run late in the evening so today has ≥ 20 hours of data |
+
 
 - Notebook 04 saves every run immediately; if Colab disconnects, run all cells again and finished runs are skipped.
   Do not re-run its data-preparation cell and benchmark cell unless you want to repeat the 36 timed runs.
